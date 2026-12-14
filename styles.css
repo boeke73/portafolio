@@ -186,3 +186,8 @@ ol, ul { padding: 0; list-style: none; }
   .timeline li { row-gap: 8px; }
   .footer .right { text-align: left; }
 }
+
+/* Contacto: teléfono destacado */
+.contact-grid + .contact-grid { border-top-color: var(--rule-soft); }
+.contact-main strong { font-size: clamp(26px, 3.4vw, 52px); font-weight: 900; letter-spacing: -0.045em; }
+.contact-item strong { overflow-wrap: anywhere; }
