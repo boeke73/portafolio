@@ -1,22 +1,22 @@
-# Portafolio de diseño
+# Eduardo Böke — Portafolio
 
-Sitio de portafolio personal hecho con HTML, CSS y JavaScript, sin dependencias.
+Portafolio en estilo editorial suizo: grilla de 12 columnas, Inter Tight, negro y blanco con acento rojo. HTML, CSS y JavaScript sin dependencias.
 
-## Ver el sitio en tu equipo
+Sitio publicado: https://boeke73.github.io/portafolio/
 
-Abre la carpeta en VS Code, haz clic derecho en `index.html` y elige **Open with Live Server**.
+## Contenido
 
-## Personalizar
-
-- **Nombre y textos:** `index.html` (busca "Tu Nombre").
-- **Correo y redes:** sección `#contacto` en `index.html`.
-- **Colores:** variables al inicio de `styles.css` (`--accent`, `--bg`, etc.).
-- **Imágenes de proyectos:** sustituye cada `<div class="thumb ...">` por una etiqueta `<img src="img/proyecto.jpg" alt="...">`.
+- **Trabajos:** proyectos de [Panal Web](https://panalweb.com).
+- **Servicios:** planes de Panal Web.
+- **Plantillas:** catálogo de [PPQL](https://ppql.website).
+- **Textos:** índice de [eduardoboke.com](https://eduardoboke.com).
 
 ## Estructura
 
 ```
-index.html   Contenido del sitio
-styles.css   Estilos
-script.js    Menú móvil, filtros y animaciones
+index.html   Contenido
+styles.css   Grilla y estilos
+script.js    Año y animaciones de aparición
 ```
+
+Las imágenes de los proyectos se cargan desde panalweb.com.

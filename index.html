@@ -3,167 +3,276 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tu Nombre — Diseño visual</title>
+    <title>Eduardo Böke — Diseño web y sistemas editoriales</title>
     <meta
       name="description"
-      content="Portafolio de diseño: identidad de marca, editorial e interfaces."
+      content="Portafolio de Eduardo Böke: diseño web, sistemas editoriales y plantillas de estilo suizo. Panal Web, PPQL y ensayos sobre oficio."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800;900&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="nav">
-      <a href="#inicio" class="logo">Tu Nombre<span>.</span></a>
-      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
-        <span></span><span></span>
-      </button>
-      <nav class="nav-links">
-        <a href="#trabajos">Trabajos</a>
-        <a href="#sobre-mi">Sobre mí</a>
-        <a href="#servicios">Servicios</a>
-        <a href="#contacto" class="nav-cta">Hablemos</a>
-      </nav>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+
+    <header class="masthead">
+      <div class="grid">
+        <a href="#inicio" class="brand">Eduardo Böke<span class="dot">.</span></a>
+        <p class="masthead-meta">Diseño web<br />Clearfield, Utah</p>
+        <nav class="masthead-nav" aria-label="Principal">
+          <a href="#trabajos">Trabajos</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#plantillas">Plantillas</a>
+          <a href="#textos">Textos</a>
+          <a href="#trayectoria">Trayectoria</a>
+        </nav>
+        <a href="#contacto" class="masthead-cta">Contacto →</a>
+      </div>
     </header>
 
-    <main>
-      <section id="inicio" class="hero">
-        <p class="eyebrow">Diseñador/a visual · Disponible para proyectos</p>
-        <h1>
-          Diseño marcas que <em>se recuerdan</em> y pantallas que se
-          entienden.
-        </h1>
-        <p class="hero-sub">
-          Identidad de marca, diseño editorial e interfaces para estudios,
-          startups y personas con algo que contar.
-        </p>
-        <div class="hero-actions">
-          <a href="#trabajos" class="btn btn-primary">Ver trabajos</a>
-          <a href="#contacto" class="btn btn-ghost">Contactar</a>
-        </div>
-        <div class="hero-shapes" aria-hidden="true">
-          <span class="shape s1"></span>
-          <span class="shape s2"></span>
-          <span class="shape s3"></span>
-        </div>
-      </section>
-
-      <section id="trabajos" class="section">
-        <div class="section-head">
-          <h2>Trabajos seleccionados</h2>
-          <div class="filters" role="group" aria-label="Filtrar trabajos">
-            <button class="filter active" data-filter="todos">Todos</button>
-            <button class="filter" data-filter="marca">Marca</button>
-            <button class="filter" data-filter="editorial">Editorial</button>
-            <button class="filter" data-filter="ui">UI / Web</button>
-          </div>
-        </div>
-
+    <main id="contenido">
+      <!-- (00) PORTADA -->
+      <section id="inicio" class="cover">
         <div class="grid">
-          <article class="card" data-cat="marca">
-            <div class="thumb t1"><span>Aurora</span></div>
-            <h3>Aurora Café</h3>
-            <p>Identidad completa para una cafetería de especialidad.</p>
-            <span class="tag">Marca</span>
-          </article>
-          <article class="card" data-cat="editorial">
-            <div class="thumb t2"><span>N°12</span></div>
-            <h3>Revista Trazo</h3>
-            <p>Rediseño editorial y sistema tipográfico.</p>
-            <span class="tag">Editorial</span>
-          </article>
-          <article class="card" data-cat="ui">
-            <div class="thumb t3"><span>App</span></div>
-            <h3>Ruta Verde</h3>
-            <p>App móvil para planificar rutas en bicicleta.</p>
-            <span class="tag">UI / Web</span>
-          </article>
-          <article class="card" data-cat="marca">
-            <div class="thumb t4"><span>Kilo</span></div>
-            <h3>Estudio Kilo</h3>
-            <p>Logotipo, papelería y guía de marca.</p>
-            <span class="tag">Marca</span>
-          </article>
-          <article class="card" data-cat="ui">
-            <div class="thumb t5"><span>Web</span></div>
-            <h3>Museo Abierto</h3>
-            <p>Sitio web accesible para un museo local.</p>
-            <span class="tag">UI / Web</span>
-          </article>
-          <article class="card" data-cat="editorial">
-            <div class="thumb t6"><span>Libro</span></div>
-            <h3>Cuentos del Sur</h3>
-            <p>Portada e interiores de una antología ilustrada.</p>
-            <span class="tag">Editorial</span>
-          </article>
+          <p class="label col-3">(00) Portafolio</p>
+          <p class="col-3 small">Diseñador web independiente.<br />Fundador de Panal Web y PPQL.</p>
+          <p class="col-3 small">Bricks, WordPress,<br />grillas suizas y tipografía.</p>
+          <p class="col-3 small">Edición <span id="year-top"></span><br />Desde 2008</p>
         </div>
-      </section>
-
-      <section id="sobre-mi" class="section about">
-        <div class="about-photo" aria-hidden="true"><span>TN</span></div>
-        <div>
-          <h2>Sobre mí</h2>
-          <p>
-            Soy diseñador/a con más de 5 años de experiencia ayudando a marcas
-            a encontrar su voz visual. Me muevo entre la tipografía, el color y
-            la estructura para crear piezas claras y con carácter.
+        <h1 class="display">
+          En la simpleza<br />está la elegancia<span class="dot">.</span>
+        </h1>
+        <div class="grid cover-foot">
+          <p class="lede col-6 col-start-7">
+            Diseño y construyo sitios web estructurados: publicaciones digitales,
+            webs de empresa y tiendas en línea. Sistemas claros, gobernados por
+            la grilla y la tipografía, pensados para durar.
           </p>
-          <p>
-            Trabajo de forma cercana con cada cliente: escucho primero, dibujo
-            después y ajusto hasta que todo encaja.
+        </div>
+      </section>
+
+      <!-- (01) TRABAJOS -->
+      <section id="trabajos" class="section">
+        <div class="grid section-head">
+          <p class="label col-3">(01) Trabajos</p>
+          <h2 class="col-9">Trabajos seleccionados</h2>
+        </div>
+
+        <ol class="works">
+          <li class="work">
+            <a class="work-link grid" href="https://vintagebeanhouse.com" target="_blank" rel="noopener">
+              <span class="work-num col-1">01</span>
+              <div class="work-media col-5">
+                <img src="https://panalweb.com/wp-content/uploads/2026/11/proyecto-vintage-bean-house-768x1024.webp"
+                  alt="Portada de Vintage Bean House" loading="lazy" width="768" height="1024" />
+              </div>
+              <div class="work-body col-6">
+                <h3>Vintage Bean House</h3>
+                <p>Revista independiente de café escrita por un barista casero. Hecha para ser útil a largo plazo, no un sitio de reseñas afiliadas.</p>
+                <dl class="meta">
+                  <div><dt>Año</dt><dd>2026</dd></div>
+                  <div><dt>Cliente</dt><dd>Proyecto propio</dd></div>
+                  <div><dt>Alcance</dt><dd>Identidad, estructura de contenidos, portada editorial, plantillas de artículo, SEO técnico</dd></div>
+                  <div><dt>Stack</dt><dd>WordPress, Bricks</dd></div>
+                </dl>
+                <span class="work-cta">vintagebeanhouse.com ↗</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="work">
+            <a class="work-link grid" href="https://1973.website" target="_blank" rel="noopener">
+              <span class="work-num col-1">02</span>
+              <div class="work-media col-5">
+                <img src="https://panalweb.com/wp-content/uploads/2026/11/proyecto-1973-768x1024.webp"
+                  alt="Portada de la publicación 1973" loading="lazy" width="768" height="1024" />
+              </div>
+              <div class="work-body col-6">
+                <h3>1973</h3>
+                <p>Publicación chilena independiente de análisis político, económico y cultural. Diseño monocromo, centrado en el texto.</p>
+                <dl class="meta">
+                  <div><dt>Año</dt><dd>2025</dd></div>
+                  <div><dt>Cliente</dt><dd>Proyecto propio · Chile</dd></div>
+                  <div><dt>Alcance</dt><dd>Dirección de arte, portada tipo revista, cinco secciones, páginas de autor, corrección de 23 artículos</dd></div>
+                  <div><dt>Stack</dt><dd>WordPress, Bricks, Advanced Themer</dd></div>
+                </dl>
+                <span class="work-cta">1973.website ↗</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="work">
+            <a class="work-link grid" href="https://entremosenelsilencio.com" target="_blank" rel="noopener">
+              <span class="work-num col-1">03</span>
+              <div class="work-media col-5">
+                <img src="https://panalweb.com/wp-content/uploads/2026/11/proyecto-entremos-en-el-silencio-768x1024.webp"
+                  alt="Portada de Entremos en el Silencio" loading="lazy" width="768" height="1024" />
+              </div>
+              <div class="work-body col-6">
+                <h3>Entremos en el Silencio</h3>
+                <p>Biblioteca en español de la obra de Neville Goddard: libros, conferencias, glosario y sección editorial, reorganizada para lectores y buscadores.</p>
+                <dl class="meta">
+                  <div><dt>Año</dt><dd>2024</dd></div>
+                  <div><dt>Cliente</dt><dd>Proyecto propio</dd></div>
+                  <div><dt>Alcance</dt><dd>Auditoría, SEO técnico, reestructura de contenidos, glosario de 44 términos, velocidad</dd></div>
+                  <div><dt>Stack</dt><dd>WordPress, Bricks, Rank Math Pro</dd></div>
+                </dl>
+                <span class="work-cta">entremosenelsilencio.com ↗</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="work">
+            <a class="work-link grid" href="https://galaxytops.com" target="_blank" rel="noopener">
+              <span class="work-num col-1">04</span>
+              <div class="work-media col-5">
+                <img src="https://panalweb.com/wp-content/uploads/2026/11/proyecto-galaxy-tops-768x1024.webp"
+                  alt="Portada de Galaxy Tops" loading="lazy" width="768" height="1024" />
+              </div>
+              <div class="work-body col-6">
+                <h3>Galaxy Tops</h3>
+                <p>Sitio de un showroom de cubiertas en Utah, limpiado y reconstruido para búsqueda local: convierte búsquedas en pedidos de presupuesto.</p>
+                <dl class="meta">
+                  <div><dt>Año</dt><dd>2023</dd></div>
+                  <div><dt>Cliente</dt><dd>Galaxy Tops Inc. · Ogden, Utah</dd></div>
+                  <div><dt>Alcance</dt><dd>Rediseño, schema local, páginas para seis ciudades, reescritura de títulos</dd></div>
+                  <div><dt>Stack</dt><dd>WordPress, JetEngine, Rank Math Pro</dd></div>
+                </dl>
+                <span class="work-cta">galaxytops.com ↗</span>
+              </div>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <!-- (02) SERVICIOS -->
+      <section id="servicios" class="section section-dark">
+        <div class="grid section-head">
+          <p class="label col-3">(02) Servicios</p>
+          <h2 class="col-9">Panal Web<span class="dot">.</span></h2>
+        </div>
+        <div class="grid">
+          <p class="lede col-6 col-start-4">
+            Mi agencia independiente de diseño web. Sitios bilingües, en español
+            e inglés, para negocios que quieren aparecer en Google y recibir
+            consultas.
           </p>
-          <ul class="tools">
-            <li>Figma</li>
-            <li>Illustrator</li>
-            <li>Photoshop</li>
-            <li>InDesign</li>
-            <li>After Effects</li>
-          </ul>
+        </div>
+        <table class="table">
+          <thead>
+            <tr><th>N.º</th><th>Servicio</th><th>Incluye</th><th>Plazo</th><th>Desde</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>01</td><td>Starter</td><td>Sitio bilingüe de 1 a 3 páginas, botones de WhatsApp y Perfil de Google</td><td>2 sem.</td><td>$900</td></tr>
+            <tr><td>02</td><td>Business</td><td>Hasta 6 páginas bilingües, SEO local, formulario y fotos optimizadas</td><td>3–4 sem.</td><td>$2.000</td></tr>
+            <tr><td>03</td><td>Tienda en línea</td><td>WooCommerce o Shopify con pagos, envíos y 20 productos cargados</td><td>4–6 sem.</td><td>$3.500</td></tr>
+            <tr><td>04</td><td>Mantenimiento</td><td>Hosting, seguridad, copias, actualizaciones y una hora de cambios</td><td>Mensual</td><td>$60/mes</td></tr>
+          </tbody>
+        </table>
+        <div class="grid">
+          <a class="link-arrow col-6" href="https://panalweb.com/servicios/" target="_blank" rel="noopener">Ver servicios en panalweb.com ↗</a>
         </div>
       </section>
 
-      <section id="servicios" class="section">
-        <h2>Servicios</h2>
-        <div class="services">
-          <div class="service">
-            <span class="num">01</span>
-            <h3>Identidad de marca</h3>
-            <p>Logotipo, paleta, tipografía y manual de uso.</p>
-          </div>
-          <div class="service">
-            <span class="num">02</span>
-            <h3>Diseño editorial</h3>
-            <p>Revistas, libros, catálogos y piezas impresas.</p>
-          </div>
-          <div class="service">
-            <span class="num">03</span>
-            <h3>Interfaces</h3>
-            <p>Sitios web y apps pensados para quien los usa.</p>
-          </div>
+      <!-- (03) PLANTILLAS -->
+      <section id="plantillas" class="section">
+        <div class="grid section-head">
+          <p class="label col-3">(03) Plantillas</p>
+          <h2 class="col-9">PPQL<span class="dot">.</span></h2>
+        </div>
+        <div class="grid">
+          <p class="lede col-6 col-start-4">
+            Plantillas web para Bricks Builder, construidas sobre una grilla suiza
+            de 12 columnas. Cada estilo vive en los controles del constructor:
+            tipografía, color y espaciado con clics, no con código.
+          </p>
+        </div>
+        <ul class="index-list">
+          <li><a href="https://ppql.website/templates/agency/" target="_blank" rel="noopener"><span>01</span><strong>Agency</strong><em>Sitio suizo para estudios y agencias</em><small>7 pág.</small></a></li>
+          <li><a href="https://ppql.website/templates/raster/" target="_blank" rel="noopener"><span>02</span><strong>Raster</strong><em>One-page suizo para estudios pequeños · gratis</em><small>2 pág.</small></a></li>
+          <li><a href="https://ppql.website/templates/slab/" target="_blank" rel="noopener"><span>03</span><strong>Slab</strong><em>Brutalista, para locales, estudios y pymes</em><small>7 pág.</small></a></li>
+          <li><a href="https://ppql.website/templates/anna/" target="_blank" rel="noopener"><span>04</span><strong>Anna</strong><em>Tienda WooCommerce suiza para pequeñas marcas</em><small>11 pág.</small></a></li>
+          <li><a href="https://ppql.website/templates/index/" target="_blank" rel="noopener"><span>05</span><strong>Index</strong><em>Portafolio de listas y tipografía muy grande</em><small>6 pág.</small></a></li>
+          <li><a href="https://ppql.website/templates/ketu/" target="_blank" rel="noopener"><span>06</span><strong>Ketu</strong><em>Blog suizo radical para escritores y estudios</em><small>7 pág.</small></a></li>
+        </ul>
+        <div class="grid">
+          <a class="link-arrow col-6" href="https://ppql.website" target="_blank" rel="noopener">Ver todas en ppql.website ↗</a>
         </div>
       </section>
 
+      <!-- (04) TEXTOS -->
+      <section id="textos" class="section">
+        <div class="grid section-head">
+          <p class="label col-3">(04) Textos</p>
+          <h2 class="col-9">Ensayos, opinión y oficio<span class="dot">.</span></h2>
+        </div>
+        <table class="table table-light">
+          <thead>
+            <tr><th>N.º</th><th>Título</th><th>Sección</th><th>Fecha</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>005</td><td><a href="https://eduardoboke.com/aprender-bricks-en-un-idioma-que-no-hablo/" target="_blank" rel="noopener">Aprendí diseño web en un idioma que no hablo</a></td><td>Ensayos</td><td>5 dic 2026</td></tr>
+            <tr><td>004</td><td><a href="https://eduardoboke.com/archivo/" target="_blank" rel="noopener">De Dreamweaver a Bricks</a></td><td>Ensayos</td><td>3 dic 2026</td></tr>
+            <tr><td>003</td><td><a href="https://eduardoboke.com/archivo/" target="_blank" rel="noopener">Mis maestros inadaptados</a></td><td>Opinión</td><td>29 nov 2026</td></tr>
+            <tr><td>002</td><td><a href="https://eduardoboke.com/archivo/" target="_blank" rel="noopener">El intruso</a></td><td>Ensayos</td><td>3 oct 2026</td></tr>
+            <tr><td>001</td><td><a href="https://eduardoboke.com/archivo/" target="_blank" rel="noopener">En la simpleza está la elegancia</a></td><td>Ensayos</td><td>1 oct 2026</td></tr>
+          </tbody>
+        </table>
+        <div class="grid">
+          <a class="link-arrow col-6" href="https://eduardoboke.com" target="_blank" rel="noopener">Leer en eduardoboke.com ↗</a>
+        </div>
+      </section>
+
+      <!-- (05) TRAYECTORIA -->
+      <section id="trayectoria" class="section">
+        <div class="grid section-head">
+          <p class="label col-3">(05) Trayectoria</p>
+          <h2 class="col-9">Llegué al diseño web sin invitación<span class="dot">.</span></h2>
+        </div>
+        <div class="grid">
+          <p class="lede col-6 col-start-4">
+            Me titulé en administración de empresas con mención en finanzas, pero
+            cada vez que abría el computador terminaba mirando páginas web. Solo
+            veía una cosa: quiero crear.
+          </p>
+        </div>
+        <ol class="timeline">
+          <li class="grid"><span class="year col-3">2008</span><h3 class="col-3">Dreamweaver</h3><p class="col-6">Mis primeras páginas, sin saber código ni bases de datos. Criticado por cercanos y lejanos, pero con un norte claro: crear sitios con propósito.</p></li>
+          <li class="grid"><span class="year col-3">2010</span><h3 class="col-3">WordPress</h3><p class="col-6">HTML y CSS todos los días, y un blog donde escribir mis ideas. Ahí empecé a hacer webs completas.</p></li>
+          <li class="grid"><span class="year col-3">2015</span><h3 class="col-3">Divi y Elementor</h3><p class="col-6">Los constructores visuales. Trabajé con emprendedores que todavía dudaban de tener una web.</p></li>
+          <li class="grid"><span class="year col-3">2022</span><h3 class="col-3">Bricks</h3><p class="col-6">Primeras pruebas a mediados de 2022 y primer cliente en enero de 2023. Menos plugins, más código y control total del diseño.</p></li>
+        </ol>
+      </section>
+
+      <!-- (06) CONTACTO -->
       <section id="contacto" class="section contact">
-        <h2>¿Tienes un proyecto en mente?</h2>
-        <p>Escríbeme y te respondo en menos de 48 horas.</p>
-        <a href="mailto:hola@tunombre.com" class="btn btn-primary btn-lg"
-          >hola@tunombre.com</a
-        >
-        <div class="socials">
-          <a href="#" target="_blank" rel="noopener">Behance</a>
-          <a href="#" target="_blank" rel="noopener">Dribbble</a>
-          <a href="#" target="_blank" rel="noopener">Instagram</a>
-          <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <div class="grid section-head">
+          <p class="label col-3">(06) Contacto</p>
+        </div>
+        <h2 class="display display-sm">Hablemos<span class="dot">.</span></h2>
+        <div class="grid contact-grid">
+          <a class="col-4 contact-item" href="https://panalweb.com/contact/" target="_blank" rel="noopener">
+            <span class="label">Proyectos</span><strong>panalweb.com ↗</strong>
+          </a>
+          <a class="col-4 contact-item" href="https://ppql.website" target="_blank" rel="noopener">
+            <span class="label">Plantillas</span><strong>ppql.website ↗</strong>
+          </a>
+          <a class="col-4 contact-item" href="https://eduardoboke.com/contacto/" target="_blank" rel="noopener">
+            <span class="label">Escríbeme</span><strong>eduardoboke.com ↗</strong>
+          </a>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <p>© <span id="year"></span> Tu Nombre. Hecho con cariño.</p>
+      <div class="grid">
+        <p class="col-6">© <span id="year"></span> Eduardo Böke</p>
+        <p class="col-6 right"><a href="#inicio">Volver arriba ↑</a></p>
+      </div>
     </footer>
 
     <script src="script.js"></script>
