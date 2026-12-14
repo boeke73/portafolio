@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tu Nombre — Diseño visual</title>
+    <meta
+      name="description"
+      content="Portafolio de diseño: identidad de marca, editorial e interfaces."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a href="#inicio" class="logo">Tu Nombre<span>.</span></a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="#trabajos">Trabajos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto" class="nav-cta">Hablemos</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero">
+        <p class="eyebrow">Diseñador/a visual · Disponible para proyectos</p>
+        <h1>
+          Diseño marcas que <em>se recuerdan</em> y pantallas que se
+          entienden.
+        </h1>
+        <p class="hero-sub">
+          Identidad de marca, diseño editorial e interfaces para estudios,
+          startups y personas con algo que contar.
+        </p>
+        <div class="hero-actions">
+          <a href="#trabajos" class="btn btn-primary">Ver trabajos</a>
+          <a href="#contacto" class="btn btn-ghost">Contactar</a>
+        </div>
+        <div class="hero-shapes" aria-hidden="true">
+          <span class="shape s1"></span>
+          <span class="shape s2"></span>
+          <span class="shape s3"></span>
+        </div>
+      </section>
+
+      <section id="trabajos" class="section">
+        <div class="section-head">
+          <h2>Trabajos seleccionados</h2>
+          <div class="filters" role="group" aria-label="Filtrar trabajos">
+            <button class="filter active" data-filter="todos">Todos</button>
+            <button class="filter" data-filter="marca">Marca</button>
+            <button class="filter" data-filter="editorial">Editorial</button>
+            <button class="filter" data-filter="ui">UI / Web</button>
+          </div>
+        </div>
+
+        <div class="grid">
+          <article class="card" data-cat="marca">
+            <div class="thumb t1"><span>Aurora</span></div>
+            <h3>Aurora Café</h3>
+            <p>Identidad completa para una cafetería de especialidad.</p>
+            <span class="tag">Marca</span>
+          </article>
+          <article class="card" data-cat="editorial">
+            <div class="thumb t2"><span>N°12</span></div>
+            <h3>Revista Trazo</h3>
+            <p>Rediseño editorial y sistema tipográfico.</p>
+            <span class="tag">Editorial</span>
+          </article>
+          <article class="card" data-cat="ui">
+            <div class="thumb t3"><span>App</span></div>
+            <h3>Ruta Verde</h3>
+            <p>App móvil para planificar rutas en bicicleta.</p>
+            <span class="tag">UI / Web</span>
+          </article>
+          <article class="card" data-cat="marca">
+            <div class="thumb t4"><span>Kilo</span></div>
+            <h3>Estudio Kilo</h3>
+            <p>Logotipo, papelería y guía de marca.</p>
+            <span class="tag">Marca</span>
+          </article>
+          <article class="card" data-cat="ui">
+            <div class="thumb t5"><span>Web</span></div>
+            <h3>Museo Abierto</h3>
+            <p>Sitio web accesible para un museo local.</p>
+            <span class="tag">UI / Web</span>
+          </article>
+          <article class="card" data-cat="editorial">
+            <div class="thumb t6"><span>Libro</span></div>
+            <h3>Cuentos del Sur</h3>
+            <p>Portada e interiores de una antología ilustrada.</p>
+            <span class="tag">Editorial</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="sobre-mi" class="section about">
+        <div class="about-photo" aria-hidden="true"><span>TN</span></div>
+        <div>
+          <h2>Sobre mí</h2>
+          <p>
+            Soy diseñador/a con más de 5 años de experiencia ayudando a marcas
+            a encontrar su voz visual. Me muevo entre la tipografía, el color y
+            la estructura para crear piezas claras y con carácter.
+          </p>
+          <p>
+            Trabajo de forma cercana con cada cliente: escucho primero, dibujo
+            después y ajusto hasta que todo encaja.
+          </p>
+          <ul class="tools">
+            <li>Figma</li>
+            <li>Illustrator</li>
+            <li>Photoshop</li>
+            <li>InDesign</li>
+            <li>After Effects</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="servicios" class="section">
+        <h2>Servicios</h2>
+        <div class="services">
+          <div class="service">
+            <span class="num">01</span>
+            <h3>Identidad de marca</h3>
+            <p>Logotipo, paleta, tipografía y manual de uso.</p>
+          </div>
+          <div class="service">
+            <span class="num">02</span>
+            <h3>Diseño editorial</h3>
+            <p>Revistas, libros, catálogos y piezas impresas.</p>
+          </div>
+          <div class="service">
+            <span class="num">03</span>
+            <h3>Interfaces</h3>
+            <p>Sitios web y apps pensados para quien los usa.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="section contact">
+        <h2>¿Tienes un proyecto en mente?</h2>
+        <p>Escríbeme y te respondo en menos de 48 horas.</p>
+        <a href="mailto:hola@tunombre.com" class="btn btn-primary btn-lg"
+          >hola@tunombre.com</a
+        >
+        <div class="socials">
+          <a href="#" target="_blank" rel="noopener">Behance</a>
+          <a href="#" target="_blank" rel="noopener">Dribbble</a>
+          <a href="#" target="_blank" rel="noopener">Instagram</a>
+          <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Tu Nombre. Hecho con cariño.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
